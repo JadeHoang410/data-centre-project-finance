@@ -90,4 +90,4 @@ This downloads the SEC data, builds the peer database, runs the sensitivity, Mon
 
 ## How AI was used
 
-AI (Claude) drafted the code, the workbook builder, the tests and this README, and gathered the public benchmarks. The assumptions, the lender tests, the treatment of the ramp-up year and the conclusions were reviewed and approved by the author. The workbook and the Python model are checked against each other by the parity test.
+AI (Claude) drafted the code, the workbook builder, the tests and this README, and gathered the public benchmarks, under the author's direction. The workbook and the Python model are checked against each other by the parity test.
