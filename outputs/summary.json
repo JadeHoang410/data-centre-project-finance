@@ -1,0 +1,113 @@
+{
+  "base": {
+    "equity_irr": 0.14844947598855673,
+    "project_irr": 0.11650989940522549,
+    "equity_npv": 26.889038384735606,
+    "equity_multiple": 6.528840094649077,
+    "debt": 127.2449198122832,
+    "equity": 82.35330540501937,
+    "gearing": 0.6070896816056579,
+    "binding_test": "DSCR",
+    "min_dscr": 1.3,
+    "avg_dscr": 1.3819982951864689,
+    "total_uses": 209.59822521730257,
+    "project_cost": 203.07692307692307,
+    "exit_value": 436.25498334632084,
+    "sale_share_of_equity_pv": 0.6232400092934105,
+    "stab_ebitda_margin": 0.39701735968616836,
+    "stab_yield_on_cost": 0.11687748013352271,
+    "debt_tests": {
+      "DSCR": 127.2449198122832,
+      "Loan to cost": 142.15384615384613,
+      "Debt yield": 237.35119042499994
+    }
+  },
+  "monte_carlo": {
+    "runs": 10000,
+    "irr_nan": 0,
+    "irr_p5": 0.08024035445115743,
+    "irr_p50": 0.11612198139942964,
+    "irr_p95": 0.14868854613169533,
+    "p_below_hurdle": 0.5745,
+    "p_npv_negative": 0.5745,
+    "p_min_dscr_below_lock_up": 0.43,
+    "p_min_dscr_below_1x": 0.226,
+    "min_dscr_p5": 0.8272173235495256,
+    "share_min_in_year3": 0.5152,
+    "p_year3_below_1x": 0.1871,
+    "p_after_year3_below_1x": 0.0768,
+    "p_after_year3_below_lock_up": 0.2325,
+    "mean_inputs": {
+      "rent_gbp_kw_month": 128.26911413059383,
+      "occ_y3": 0.6838214224427643,
+      "occ_y4": 0.8703445434030015,
+      "occ_stab": 0.9168571525726582,
+      "power_gbp_kwh": 0.18998520500207824,
+      "pue_actual": 1.366605160000691,
+      "opex_gbp_m_per_mw": 0.3100600869921763,
+      "capex_overrun": 0.08395679599799934,
+      "rent_escalation": 0.024964191491646956,
+      "exit_yield": 0.07665388723330124
+    }
+  },
+  "ml": {
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "test_r2": 0.9921312549669755,
+    "test_mae": 0.001373526944370616,
+    "baseline_mae": 0.016913623107902526,
+    "top_driver": "Rent per kW",
+    "ranking": [
+      {
+        "input": "Rent per kW",
+        "irr_change_per_1sd": 0.011811121685128462,
+        "share_of_effect": 0.21713022468580156
+      },
+      {
+        "input": "Actual PUE",
+        "irr_change_per_1sd": -0.008351405991532187,
+        "share_of_effect": 0.15352840379817073
+      },
+      {
+        "input": "Long-run letting",
+        "irr_change_per_1sd": 0.008101490562747901,
+        "share_of_effect": 0.14893407358542682
+      },
+      {
+        "input": "Rent indexation",
+        "irr_change_per_1sd": 0.007581718141028516,
+        "share_of_effect": 0.13937881662321006
+      },
+      {
+        "input": "Build-cost overrun",
+        "irr_change_per_1sd": -0.006953131619338153,
+        "share_of_effect": 0.1278231713316248
+      },
+      {
+        "input": "Non-power opex",
+        "irr_change_per_1sd": -0.004150758880235088,
+        "share_of_effect": 0.07630564076033633
+      },
+      {
+        "input": "Exit yield",
+        "irr_change_per_1sd": -0.003876375177317387,
+        "share_of_effect": 0.07126149705807842
+      },
+      {
+        "input": "Year-3 letting",
+        "irr_change_per_1sd": 0.0014735770911436415,
+        "share_of_effect": 0.02708956299169555
+      },
+      {
+        "input": "Electricity price",
+        "irr_change_per_1sd": -0.001288583366634266,
+        "share_of_effect": 0.023688723508451574
+      },
+      {
+        "input": "Year-4 letting",
+        "irr_change_per_1sd": 0.0008083255934465528,
+        "share_of_effect": 0.014859885657204197
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+company,metric,concept
+Digital Realty,d_and_a,DepreciationAndAmortization
+Digital Realty,dev_capex,PaymentsToDevelopRealEstateAssets
+Digital Realty,gross_real_estate,RealEstateGrossAtCarryingValue
+Digital Realty,interest,InterestExpense
+Digital Realty,operating_income,OperatingIncomeLoss
+Digital Realty,revenue,Revenues
+Equinix,d_and_a,DepreciationDepletionAndAmortization
+Equinix,dev_capex,PaymentsToAcquireProductiveAssets
+Equinix,gross_real_estate,PropertyPlantAndEquipmentGross
+Equinix,interest,InterestExpense
+Equinix,interest,InterestExpenseNonoperating
+Equinix,operating_income,OperatingIncomeLoss
+Equinix,revenue,Revenues
+Equinix,revenue,RevenueFromContractWithCustomerExcludingAssessedTax
