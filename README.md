@@ -17,6 +17,12 @@ If you build this data centre, how much senior debt will lenders provide, what w
 - **What moves returns most:** rent (22% of the effect), actual PUE (15%) and long-run letting (15%). Electricity price explains only 2%, because tenants pay for their power. The operator's real exposure is efficiency: every point of PUE above the 1.30 tenants pay for is the operator's cost.
 - **The sale matters:** 62% of the equity's present value comes from selling the building in year 17.
 
+## Dashboard (Power BI)
+
+![Power BI dashboard](dashboard/dashboard.png)
+
+Built in Power BI Desktop from the CSV files in `outputs/` (steps in `docs/power_bi_guide.md`). The cards show the spread of equity returns and the chance of missing the hurdle or the lender's cover ratio. The slicers on rent and actual PUE filter the cards and the histogram, so a reader can ask, for example, what happens if PUE comes in above 1.40.
+
 ## Method
 
 | Step | What it does | Tool | File |
