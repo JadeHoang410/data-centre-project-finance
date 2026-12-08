@@ -88,7 +88,7 @@ All inputs, with their basis, are on the Assumptions sheet. Monte Carlo ranges a
 
 ```
 pip install -r requirements.txt
-export SEC_CONTACT="Your Name your.email@example.com"   # SEC requirement for the download
+export SEC_CONTACT="Your Name your.email@example.com"   # replace with your own name and email: the SEC asks every downloader to identify themselves
 bash scripts/run_all.sh
 ```
 
